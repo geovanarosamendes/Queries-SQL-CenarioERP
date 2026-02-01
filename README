@@ -1,0 +1,29 @@
+Descrição do Projeto
+
+Este documento apresenta um exercício prático de SQL aplicado a um cenário real de expedição de pedidos,
+simulando o dia a dia de uma empresa que realiza envios semanalmente, como ocorre em sistemas ERP.
+
+O objetivo do projeto é demonstrar o uso da linguagem SQL para consulta, organização e validação de dados, 
+com foco em evitar problemas comuns no processo de envio, como:
+
+    - atraso na entrega;
+    - envio de pedidos fora de ordem;
+    - envio de produtos errados ou incompletos;
+    - troca de pedidos entre clientes.
+
+
+Para isso, o processo foi dividido em ações do usuário, representando decisões tomadas no setor de expedição ao longo do dia, 
+da mesma forma que essas informações seriam consultadas e validadas dentro de um ERP 
+(por exemplo: verificar pedidos da semana, conferir produtos por pedido, identificar clientes e montar a lista de frete).
+
+Cada ação é trabalhada em três etapas:
+
+    - descrição simples do cenário, usando linguagem do dia a dia;
+
+    - definição da lógica da consulta por meio de "pseudocódigo" SQL;
+
+    - implementação da consulta em SQL.
+
+As consultas consideram um modelo de dados simplificado, adequado ao contexto de expedição em sistemas ERP, priorizando informações como pedidos, produtos, clientes, datas e status, sem foco em valores financeiros.
+
+O foco do projeto está no raciocínio por trás das consultas, demonstrando como necessidades reais de um processo operacional podem ser traduzidas em lógica e, posteriormente, em SQL.
