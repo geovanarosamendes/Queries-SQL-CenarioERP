@@ -1,29 +1,41 @@
-Descrição do Projeto
+📄 Descrição do Projeto
 
-Este documento apresenta um exercício prático de SQL aplicado a um cenário real de expedição de pedidos,
-simulando o dia a dia de uma empresa que realiza envios semanalmente, como ocorre em sistemas ERP.
+Este projeto apresenta um exercício prático de SQL aplicado a um cenário real de expedição de pedidos, 
+simulando o fluxo operacional de uma empresa que realiza envios periódicos, como ocorre em sistemas de gestão empresarial (ERP).
 
-O objetivo do projeto é demonstrar o uso da linguagem SQL para consulta, organização e validação de dados, 
-com foco em evitar problemas comuns no processo de envio, como:
+- O projeto explora a análise de processos operacionais de expedição e a aplicação de regras de negócio em consultas SQL, com foco na consistência e confiabilidade dos dados utilizados no envio de pedidos.
 
-    - atraso na entrega;
-    - envio de pedidos fora de ordem;
-    - envio de produtos errados ou incompletos;
-    - troca de pedidos entre clientes.
+O fluxo modelado considera situações comuns do dia a dia operacional, como:
 
+    - identificação dos pedidos gerados dentro de um período específico;
 
-Para isso, o processo foi dividido em ações do usuário, representando decisões tomadas no setor de expedição ao longo do dia, 
-da mesma forma que essas informações seriam consultadas e validadas dentro de um ERP 
-(por exemplo: verificar pedidos da semana, conferir produtos por pedido, identificar clientes e montar a lista de frete).
+    - verificação de pedidos que já foram pagos e estão aptos para envio;
 
-Cada ação é trabalhada em três etapas:
+    - validação para evitar reenvio de pedidos já despachados;
 
-    - descrição simples do cenário, usando linguagem do dia a dia;
+    - associação correta entre pedidos, clientes e endereços de entrega;
 
-    - definição da lógica da consulta por meio de "pseudocódigo" SQL;
+    - organização da fila de expedição com base na data do pedido;
 
-    - implementação da consulta em SQL.
+    - conferência final para garantir que pedidos pagos recentemente não fiquem fora do envio. 
 
-As consultas consideram um modelo de dados simplificado, adequado ao contexto de expedição em sistemas ERP, priorizando informações como pedidos, produtos, clientes, datas e status, sem foco em valores financeiros.
+---
 
-O foco do projeto está no raciocínio por trás das consultas, demonstrando como necessidades reais de um processo operacional podem ser traduzidas em lógica e, posteriormente, em SQL.
+As consultas foram estruturadas para refletir ações reais executadas por usuários do setor de expedição, como conferência de pedidos da semana, separação de produtos,
+validação de clientes e montagem da lista de frete.
+
+O projeto utiliza consultas diretas, CTEs (Common Table Expressions) e views, conforme o contexto de uso:
+
+    - CTEs são aplicadas para organizar a lógica de consultas encadeadas e facilitar a leitura do fluxo;
+
+    - View é utilizada para representar uma estrutura reutilizável, como a fila de frete, simulando como esses dados seriam consumidos por outras partes do sistema.
+
+--- 
+
+O modelo de dados é intencionalmente simplificado, priorizando informações operacionais —> pedidos, clientes, produtos, datas e status <- 
+sem foco em valores financeiros, mantendo o projeto alinhado ao contexto de expedição e logística.
+
+---
+
+De forma geral, o projeto reflete como necessidades operacionais reais podem ser traduzidas em regras claras e implementadas de forma consistente por meio de SQL, 
+apoiando processos de expedição, conferência e integração entre sistemas.
